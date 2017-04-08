@@ -18,5 +18,5 @@ This project is inspired from
 5. Manager/Employee views reports on timesheets.
 
 
-Technologies used are :
+**Technologies used are :**
 Spring 3.1.0, Hibernate 3.6.8, MySQL 5.1.6, Maven , Tomcat7
