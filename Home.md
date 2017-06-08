@@ -1,7 +1,3 @@
-This project is inspired from 
-[Java Code Geeks](https://www.javacodegeeks.com/2012/09/spring-dao-and-service-layer.html)
-
-
 # This is a timesheet management application.
 
 **Entities**
